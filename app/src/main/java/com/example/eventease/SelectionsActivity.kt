@@ -31,6 +31,13 @@ class SelectionsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_selections)
 
+        supportActionBar?.apply {
+            setDisplayShowHomeEnabled(true)
+            setDisplayUseLogoEnabled(true)
+            setLogo(R.drawable.ic_eventease)
+            title = "Browse Rentals"
+        }
+
         containerSelectedItems =
             findViewById(R.id.containerSelectedItems)
 

@@ -20,6 +20,13 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+        supportActionBar?.apply {
+            setDisplayShowHomeEnabled(true)
+            setDisplayUseLogoEnabled(true)
+            setLogo(R.drawable.ic_eventease)
+            title = "EventEase"
+        }
+
         btnEventDate = findViewById(R.id.btnEventDate)
 
         val btnPhotoBooths =

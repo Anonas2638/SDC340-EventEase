@@ -18,6 +18,13 @@ class CatalogActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_catalog)
 
+        supportActionBar?.apply {
+            setDisplayShowHomeEnabled(true)
+            setDisplayUseLogoEnabled(true)
+            setLogo(R.drawable.ic_eventease)
+            title = "Browse Rentals"
+        }
+
         val category = intent.getStringExtra("category")
             ?: "All Rentals"
 

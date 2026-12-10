@@ -24,6 +24,13 @@ class DetailsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_details)
 
+        supportActionBar?.apply {
+            setDisplayShowHomeEnabled(true)
+            setDisplayUseLogoEnabled(true)
+            setLogo(R.drawable.ic_eventease)
+            title = "Browse Rentals"
+        }
+
         val prefs = getSharedPreferences("EventEase", MODE_PRIVATE)
 
         val itemName = intent.getStringExtra("item_name")

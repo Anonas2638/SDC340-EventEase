@@ -1,7 +1,17 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.EventEase" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+    <style name="Base.Theme.EventEase"
+        parent="Theme.Material3.DayNight">
+
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#6750A4</item>
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">false</item>
+
     </style>
+
+    <style name="Theme.EventEase"
+        parent="Base.Theme.EventEase" />
+
 </resources>
