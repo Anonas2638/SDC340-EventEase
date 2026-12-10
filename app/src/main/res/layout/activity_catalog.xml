@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF7FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtCatalogTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/browse"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/txtCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explore our event rentals"
+            android:textSize="16sp"
+            android:textColor="#6750A4"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <ImageView
+            android:id="@+id/imgPhotoBooth"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/img_photo_booth"
+            android:contentDescription="@string/image_description"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/txtPhotoBoothName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Classic Photo Booth"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/txtPhotoBoothPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimated rental: $350.00"
+            android:textSize="18sp"
+            android:textColor="#6750A4" />
+
+        <Button
+            android:id="@+id/btnPhotoBoothDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/view_details" />
+
+        <ImageView
+            android:id="@+id/imgFlowerWall"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/img_flower_wall"
+            android:contentDescription="@string/image_description"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/txtFlowerWallName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elegant Flower Wall"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/txtFlowerWallPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimated rental: $250.00"
+            android:textSize="18sp"
+            android:textColor="#6750A4" />
+
+        <Button
+            android:id="@+id/btnFlowerWallDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/view_details" />
+
+        <ImageView
+            android:id="@+id/imgWelcomeSign"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@drawable/img_welcome_sign"
+            android:contentDescription="Personalized welcome sign"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/txtWelcomeSignName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Personalized Welcome Sign"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/txtWelcomeSignPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimated rental: $100.00"
+            android:textSize="18sp"
+            android:textColor="#6750A4" />
+
+        <Button
+            android:id="@+id/btnWelcomeSignDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/view_details" />
+
+        <Button
+            android:id="@+id/btnCatalogSelections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Selections"
+            android:backgroundTint="#382554"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+
+</ScrollView>

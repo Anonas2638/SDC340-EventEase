@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF7FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtDetailsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/details"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:gravity="center" />
+
+        <ImageView
+            android:id="@+id/imgRentalItem"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:src="@drawable/img_photo_booth"
+            android:contentDescription="@string/image_description"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/txtItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Classic Photo Booth"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/txtItemDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Capture unforgettable memories at weddings, birthdays, and special events with our classic photo booth rental."
+            android:textSize="17sp"
+            android:textColor="#62576F"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/txtItemPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estimated rental: $350.00"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#6750A4"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnSelectDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/event_date"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/btnAddSelection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_selection"
+            android:backgroundTint="#382554"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

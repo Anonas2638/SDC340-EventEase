@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF7FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:src="@drawable/ic_eventease"
+            android:contentDescription="@string/app_name" />
+
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:gravity="center"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tagline"
+            android:textSize="20sp"
+            android:textColor="#6750A4"
+            android:gravity="center"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/intro"
+            android:textSize="16sp"
+            android:textColor="#62576F"
+            android:gravity="center"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnEventDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/event_date"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/browse"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#382554"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnPhotoBooths"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/photo_booths"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnFlowerWalls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/flower_walls" />
+
+        <Button
+            android:id="@+id/btnSignsDecor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/signs_decor" />
+
+        <Button
+            android:id="@+id/btnMySelections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/selections"
+            android:backgroundTint="#382554"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

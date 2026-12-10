@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">EventEase</string>
+    <string name="tagline">Plan Your Perfect Event</string>
+    <string name="welcome">Welcome to EventEase</string>
+    <string name="intro">Discover beautiful rentals for your special occasion.</string>
+    <string name="event_date">Select Event Date</string>
+    <string name="browse">Browse Rentals</string>
+    <string name="photo_booths">Photo Booths</string>
+    <string name="flower_walls">Flower Walls</string>
+    <string name="signs_decor">Signs &amp; Decor</string>
+    <string name="selections">My Selections</string>
+    <string name="details">Rental Item Details</string>
+    <string name="view_details">View Details</string>
+    <string name="add_selection">Add to My Selections</string>
+    <string name="estimated_total">Estimated Total</string>
+    <string name="inquiry">Prepare Rental Inquiry</string>
+    <string name="remove_item">Remove Item</string>
+    <string name="image_description">Event rental illustration</string>
+</resources>
